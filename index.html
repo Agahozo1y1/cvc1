@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>RWANDA WONDERS TRAVEL</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:italic}
+body{background:#0d1e12;color:white;display:flex }
+
+/* Sidebar */
+aside{
+width:200px;
+height:100vh;
+background:#353d0b;
+padding:25px;
+position:fixed;
+left:0;
+top:0;
+}
+aside h2{color:#ffe66d;margin-bottom:20px}
+aside a{
+display:block;
+color:white;
+text-decoration:none;
+padding:10px 0;
+font-weight:bold;
+}
+aside a:hover{color:#ffe66d}
+
+/* Main Content */
+main{
+margin-left:240px;
+width:100%;
+}
+
+section{
+padding:80px;
+min-height:100vh;
+border-bottom:1px solid #133b19;
+}
+
+/* Hero */
+.hero{
+background:url('https://images.unsplash.com/photo-1503220317375-aaad61436b1b?auto=format&fit=crop&w=1200&q=60') center/cover no-repeat;
+display:flex;
+flex-direction:column;
+justify-content:center;
+}
+.hero h1{
+font-size:55px;
+color:#ffe66d;
+}
+.hero p{width:60%;font-size:20px;margin:15px 0}
+.hero button{
+padding:12px 25px;
+background:#ffe66d;
+color:black;
+border:none;
+border-radius:5px;
+font-weight:bold;
+cursor:pointer;
+}
+
+/* Cards */
+.grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+margin-top:30px;
+}
+.card{
+background:#343b13;
+padding:25px;
+border-radius:10px;
+}
+.card:hover{
+transform:scale(1.05);
+border-color:#ffe66d;
+}
+
+/* Testimonials */
+.testimonial{
+background:#133b19;
+padding:20px;
+margin:10px 0;
+border-radius:8px;
+}
+
+/* Contact */
+.contact-box{
+background:#133b19;
+padding:25px;
+border-radius:10px;
+width:50%;
+}
+input,textarea{
+width:100%;
+padding:10px;
+margin:8px 0;
+border-radius:5px;
+border:none;
+}
+button{
+padding:10px 20px;
+background:#ffe66d;
+border:none;
+border-radius:5px;
+cursor:pointer;
+font-weight:bold;
+}
+</style>
+</head>
+<body>
+
+<!-- Sidebar -->
+<aside>
+<h2>Rwanda Wonders</h2>
+<a href="#home">Home</a>
+<a href="#why">Why Rwanda</a>
+<a href="#adventures">Adventures</a>
+<a href="#reviews">Testimonials</a>
+<a href="#packages">Packages</a>
+<a href="#contact">Contact</a>
+</aside>
+
+<!-- Main Site -->
+<main>
+
+<section class="hero" id="home">
+<h1>Rwanda Wonders Travel</h1>
+<p>Experience Rwanda like never before — breathtaking landscapes, warm culture, wildlife, lakes, mountains & unforgettable adventures.</p>
+<button>Book Your Journey</button>
+</section>
+
+<section id="why">
+<h2>Why Visit Rwanda?</h2>
+<div class="grid">
+<div class="card">Land of a Thousand Hills</div>
+<div class="card">World Famous Mountain Gorillas</div>
+<div class="card">Clean & Safe Modern Country</div>
+</div>
+</section>
+
+<section id="adventures">
+<h2>Top Adventures</h2>
+<div class="grid">
+<div class="card">Gorilla Trekking</div>
+<div class="card">Safari in Akagera</div>
+<div class="card">Nyungwe Canopy Walk</div>
+</div>
+</section>
+
+<section id="reviews">
+<h2>What Travelers Say</h2>
+<div class="testimonial">“Rwanda was the best trip of my life!”</div>
+<div class="testimonial">“Beautiful, peaceful and full of adventure.”</div>
+<div class="testimonial">“I can't wait to return!”</div>
+<div class="testimonial">“It is the most  cleanest country in Africa”</div>
+
+</section>
+
+<section id="packages">
+<h2>Travel Packages</h2>
+<div class="grid">
+<div class="card">3 Days – Gorilla Adventure</div>
+<div class="card">5 Days – Wildlife Safari</div>
+<div class="card">7 Days – Explore All Rwanda</div>
+</div>
+</section>
+
+<section id="contact">
+<form id="bookingForm">
+  <input id="name" type="text" placeholder="Your Name" required>
+  <input id="email" type="email" placeholder="Your Email" required>
+  <input id="phone" type="text" placeholder="Phone Number" required>
+  <input id="place" type="text" placeholder="Where do you want to visit?" required>
+  <textarea id="message" placeholder="Additional Message"></textarea>
+  <button type="submit">Send Booking</button>
+</form>
+
+<script src="script.js"></script>
+</div>
+</section>
+
+</main>
+</body>
+</html>

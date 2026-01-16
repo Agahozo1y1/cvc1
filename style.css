@@ -1,0 +1,46 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #17be0b;
+}
+
+header {
+  background: #156b04;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+nav a {
+  color: rgb(255, 255, 255);
+  margin: 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  background: url('images/rwanda.jpg') center/cover;
+  padding: 80px;
+  color: white;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  padding: 20px;
+}
+
+.card {
+  background: rgb(255, 253, 255);
+  padding: 20px;
+  width: 250px;
+  border-radius: 10px;
+}
+footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
